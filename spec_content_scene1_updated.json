@@ -25,8 +25,8 @@
       "description": "Initially invisible, when it appears, apply a yelloq glow effect.",
       "dimension": "75x119",
       "center": "(2964, 1108)",
-      "scale": "3.0232791032901734",
-      "rotation": "-1.713384287160616"
+      "scale": "3.02",
+      "rotation": "-1.71"
     },
     {
       "name": "closet_door",
@@ -34,8 +34,8 @@
       "description": "Initially invisible.",
       "dimension": "156x554",
       "center": "(578, 872)",
-      "scale": "1.9035759794523632",
-      "rotation": "-40.38714762729767"
+      "scale": "1.9",
+      "rotation": "-40.39"
     },
     {
       "name": "nightstand",
@@ -43,8 +43,8 @@
       "description": "Initially invisible.",
       "dimension": "313x343",
       "center": "(3470, 1794)",
-      "scale": "1.9304782176810324",
-      "rotation": "0.2914854509951369"
+      "scale": "1.93",
+      "rotation": "0.29"
     },
     {
       "name": "nightstand_drawer",
@@ -52,8 +52,8 @@
       "description": "Initially invisible.",
       "dimension": "146x126",
       "center": "(3380, 1804)",
-      "scale": "104.31842806864638",
-      "rotation": "-152.03604276206934"
+      "scale": "104.32",
+      "rotation": "-152.04"
     },
     {
       "name": "scene_2_background",
@@ -61,8 +61,8 @@
       "description": "Initially invisible.",
       "dimension": "1920x1080",
       "center": "(1928, 1086)",
-      "scale": "1.9197619367347167",
-      "rotation": "-0.00014648060813931678"
+      "scale": "1.92",
+      "rotation": "-0.0"
     },
     {
       "name": "pepper_spray",
@@ -70,8 +70,8 @@
       "description": "Initially invisible.",
       "dimension": "560x602",
       "center": "(2342, 1169)",
-      "scale": "1.9020707370625338",
-      "rotation": "-0.38730338309759266"
+      "scale": "1.9",
+      "rotation": "-0.39"
     },
     {
       "name": "pepper_spray_dialog",
@@ -79,8 +79,8 @@
       "description": "Initially invisible.",
       "dimension": "669x293",
       "center": "(2527, 1762)",
-      "scale": "1.7069997260363379",
-      "rotation": "0.5629248191132511"
+      "scale": "1.71",
+      "rotation": "0.56"
     },
     {
       "name": "use_button",
@@ -88,8 +88,8 @@
       "description": "Initially invisible.",
       "dimension": "256x70",
       "center": "(2197, 1881)",
-      "scale": "1.9693471402121228",
-      "rotation": "12.863977793852298"
+      "scale": "1.97",
+      "rotation": "12.86"
     },
     {
       "name": "discard_button",
@@ -97,8 +97,8 @@
       "description": "Initially invisible.",
       "dimension": "256x70",
       "center": "(2690, 1881)",
-      "scale": "1.5407566363011043",
-      "rotation": "-0.38222561793335663"
+      "scale": "1.54",
+      "rotation": "-0.38"
     }
   ]
 }

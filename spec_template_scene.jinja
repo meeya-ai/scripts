@@ -9,7 +9,7 @@ Author: {{ spec_author }}
 {% for asset in assets %}
 - **{{ asset.name }}:** {{ asset.description }}
   - Dimension: {{ asset.dimension }}
-  - Center Coordinate: {{ asset.center}}
+  - Center Coordinate: {{ asset.center }}
   - Scale: {{ asset.scale }}
   - Rotation: {{ asset.rotation }}
 {% endfor %}
@@ -17,12 +17,13 @@ Author: {{ spec_author }}
 # Events and User Actions
 {% for event in events %}
 ## Event: {{ event.name }}
+- **Trigger:** {{ event.trigger }}
 - **Preconditions:** 
-  {% for condition in preconditions %}
+  {% for condition in event.preconditions %}
   - {{ condition }}
   {% endfor %}
 - **Responses:** 
-  {% for response in responses %}
+  {% for response in event.responses %}
   - {{ response }}
   {% endfor %}
 {% endfor %}

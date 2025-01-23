@@ -3,6 +3,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 import json
 import os
+from PIL import Image
 
 
 def extract_asset_placement(keyframe_path, asset_path, colored_input=True):
@@ -150,8 +151,10 @@ def rewrite_json(json_path):
             
             if initialization:
                 out_asset["center"] = str(initialization["center"])
-                out_asset["scale"] = str(initialization["scale"])
-                out_asset["rotation"] = str(initialization["rotation"])
+                # round the scale and rotation to 2 decimal places
+                out_asset["scale"] = str(round(initialization["scale"], 2))
+                out_asset["rotation"] = str(round(initialization["rotation"], 2))
+
             else:
                 out_asset["center"] = "N/A"
                 out_asset["scale"] = "N/A"
@@ -166,10 +169,36 @@ def rewrite_json(json_path):
     
     print(f"Updated JSON file: {output_path}")
 
+def rotate_image(image_path, angle):
+    """
+    Rotates an image by a given angle and saves it as {filename}_rotated.{extension}.
+
+    :param image_path: Path to the input image file.
+    :param angle: Angle in degrees to rotate the image.
+    :return: Path to the rotated image.
+    """
+    # Open the image
+    img = Image.open(image_path)
+
+    # Rotate the image (expand=True ensures the whole image fits)
+    rotated_img = img.rotate(angle, expand=True)
+
+    # Extract filename and extension
+    filename, ext = os.path.splitext(image_path)
+    output_path = f"{filename}_rotated{ext}"
+
+    # Save the rotated image
+    rotated_img.save(output_path)
+
+    print(f"Rotated image saved at: {output_path}")
+    return output_path
 
 def main():
+    # rewrite a JSON file
     json_path = "scripts/spec_content_scene1.json"
     rewrite_json(json_path)
+
+    ## asset placement for a folder
     # keyframe_path = "asset-placement/organized_assets/shot_5/shot_5.png"
     # asset_dir = "asset-placement/organized_assets/shot_5"
     # for file in os.listdir(asset_dir):
@@ -179,11 +208,11 @@ def main():
     #         extract_asset_placement(keyframe_path, asset_path, colored_input=True)
     #         extract_asset_placement(keyframe_path, asset_path, colored_input=False)
 
-# def main():
-#     keyframe_path = "SeriesAI_assets/keyframes-15/1.png"
-#     asset_path = "SeriesAI_assets/UI/shot_01.png"
-#     extract_asset_placement(keyframe_path, asset_path, colored_input=True)
-#     extract_asset_placement(keyframe_path, asset_path, colored_input=False)
+    ## asset placement for a single asset
+    # keyframe_path = "asset-placement/organized_assets/keyframes-15/1.png"
+    # asset_path = "asset-placement/organized_assets/shot_1/shot_1.png"
+    # extract_asset_placement(keyframe_path, asset_path, colored_input=True)
+
 
 if __name__ == "__main__":
     main()
