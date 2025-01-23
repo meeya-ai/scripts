@@ -1,0 +1,31 @@
+Playable ad specification template
+---
+Scene Title: {{ scene_title }}
+Version: {{ spec_version }}
+Author: {{ spec_author }}
+---
+
+# Assets
+{% for asset in assets %}
+- **{{ asset.name }}:** {{ asset.description }}
+  - Dimension: {{ asset.dimension }}
+  - Center Coordinate: {{ asset.center}}
+  - Scale: {{ asset.scale }}
+  - Rotation: {{ asset.rotation }}
+{% endfor %}
+
+# Events and User Actions
+{% for event in events %}
+## Event: {{ event.name }}
+- **Preconditions:** 
+  {% for condition in preconditions %}
+  - {{ condition }}
+  {% endfor %}
+- **Responses:** 
+  {% for response in responses %}
+  - {{ response }}
+  {% endfor %}
+{% endfor %}
+
+# Additional Notes
+{{ additional_notes }}

@@ -1,0 +1,80 @@
+{
+  "scene_title": "Scene 2: Panning Comic Book",
+  "spec_version": "1.0",
+  "spec_author": "Yolanda Wang",
+  "asset_groups": [
+    {
+      "keyframe": "asset-placement/organized_assets/keyframes-15/5.png",
+      "assets":
+        [
+          {
+            "name": "bedside_lamp",
+            "path": "asset-placement/organized_assets/shot_5/bedsideLamp.png",
+            "description": "Initially invisible, when it appears, apply a yelloq glow effect."
+          },
+          {
+            "name": "closet_door",
+            "path": "asset-placement/organized_assets/shot_5/closetDoor.png",
+            "description": "Initially invisible."
+          },
+          {
+            "name": "nightstand",
+            "path": "asset-placement/organized_assets/shot_5/nightstand.png",
+            "description": "Initially invisible."
+          },
+          {
+            "name": "nightstand_drawer",
+            "path": "asset-placement/organized_assets/shot_5/nightstandDrawer.png",
+            "description": "Initially invisible."
+          },
+          {
+            "name": "scene_2_background",
+            "path": "asset-placement/organized_assets/shot_5/shot_5.png",
+            "description": "Initially invisible."
+          }
+        ]
+    },
+    {
+      "keyframe": "asset-placement/organized_assets/keyframes-15/8.png",
+      "assets":
+        [
+          {
+            "name": "pepper_spray",
+            "path": "asset-placement/organized_assets/shot_5/HEX_PepperSpray.png",
+            "description": "Initially invisible."
+          },
+          {
+            "name": "pepper_spray_dialog",
+            "path": "asset-placement/organized_assets/shot_5/Shot05-PepperSpray.png",
+            "description": "Initially invisible."
+          },
+          {
+            "name": "use_button",
+            "path": "asset-placement/organized_assets/shot_5/use.png",
+            "description": "Initially invisible."
+          },
+          {
+            "name": "discard_button",
+            "path": "asset-placement/organized_assets/shot_5/discard.png",
+            "description": "Initially invisible."
+          }
+        ]
+    }
+  ],
+  "events": [
+    {
+      "name": "Hero Jump",
+      "preconditions": [
+        "User taps the screen",
+        "Hero is standing",
+        "Hero is not jumping"
+      ],
+      "responses": [
+        "Hero jumps", 
+        "Play jump sound effect", 
+        "Camera pans up"
+      ]
+    }
+  ],
+  "additional_notes": "Make sure animations run smoothly at 60 FPS. The game should support both portrait and landscape orientations."
+}

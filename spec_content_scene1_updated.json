@@ -1,0 +1,104 @@
+{
+  "scene_title": "Scene 2: Panning Comic Book",
+  "spec_version": "1.0",
+  "spec_author": "Yolanda Wang",
+  "events": [
+    {
+      "name": "Hero Jump",
+      "preconditions": [
+        "User taps the screen",
+        "Hero is standing",
+        "Hero is not jumping"
+      ],
+      "responses": [
+        "Hero jumps",
+        "Play jump sound effect",
+        "Camera pans up"
+      ]
+    }
+  ],
+  "additional_notes": "Make sure animations run smoothly at 60 FPS. The game should support both portrait and landscape orientations.",
+  "assets": [
+    {
+      "name": "bedside_lamp",
+      "path": "asset-placement/organized_assets/shot_5/bedsideLamp.png",
+      "description": "Initially invisible, when it appears, apply a yelloq glow effect.",
+      "dimension": "75x119",
+      "center": "(2964, 1108)",
+      "scale": "3.0232791032901734",
+      "rotation": "-1.713384287160616"
+    },
+    {
+      "name": "closet_door",
+      "path": "asset-placement/organized_assets/shot_5/closetDoor.png",
+      "description": "Initially invisible.",
+      "dimension": "156x554",
+      "center": "(578, 872)",
+      "scale": "1.9035759794523632",
+      "rotation": "-40.38714762729767"
+    },
+    {
+      "name": "nightstand",
+      "path": "asset-placement/organized_assets/shot_5/nightstand.png",
+      "description": "Initially invisible.",
+      "dimension": "313x343",
+      "center": "(3470, 1794)",
+      "scale": "1.9304782176810324",
+      "rotation": "0.2914854509951369"
+    },
+    {
+      "name": "nightstand_drawer",
+      "path": "asset-placement/organized_assets/shot_5/nightstandDrawer.png",
+      "description": "Initially invisible.",
+      "dimension": "146x126",
+      "center": "(3380, 1804)",
+      "scale": "104.31842806864638",
+      "rotation": "-152.03604276206934"
+    },
+    {
+      "name": "scene_2_background",
+      "path": "asset-placement/organized_assets/shot_5/shot_5.png",
+      "description": "Initially invisible.",
+      "dimension": "1920x1080",
+      "center": "(1928, 1086)",
+      "scale": "1.9197619367347167",
+      "rotation": "-0.00014648060813931678"
+    },
+    {
+      "name": "pepper_spray",
+      "path": "asset-placement/organized_assets/shot_5/HEX_PepperSpray.png",
+      "description": "Initially invisible.",
+      "dimension": "560x602",
+      "center": "(2342, 1169)",
+      "scale": "1.9020707370625338",
+      "rotation": "-0.38730338309759266"
+    },
+    {
+      "name": "pepper_spray_dialog",
+      "path": "asset-placement/organized_assets/shot_5/Shot05-PepperSpray.png",
+      "description": "Initially invisible.",
+      "dimension": "669x293",
+      "center": "(2527, 1762)",
+      "scale": "1.7069997260363379",
+      "rotation": "0.5629248191132511"
+    },
+    {
+      "name": "use_button",
+      "path": "asset-placement/organized_assets/shot_5/use.png",
+      "description": "Initially invisible.",
+      "dimension": "256x70",
+      "center": "(2197, 1881)",
+      "scale": "1.9693471402121228",
+      "rotation": "12.863977793852298"
+    },
+    {
+      "name": "discard_button",
+      "path": "asset-placement/organized_assets/shot_5/discard.png",
+      "description": "Initially invisible.",
+      "dimension": "256x70",
+      "center": "(2690, 1881)",
+      "scale": "1.5407566363011043",
+      "rotation": "-0.38222561793335663"
+    }
+  ]
+}
